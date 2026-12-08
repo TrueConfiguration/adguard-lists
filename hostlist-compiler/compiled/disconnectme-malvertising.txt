@@ -3,7 +3,7 @@
 ! Description: Disconnect.me malvertising
 ! Homepage: https://dsi.ut-capitole.fr/blacklists/download/publicite.tar.gz
 ! License: GPLv3
-! Last modified: 2026-12-06T09:01:10.804Z
+! Last modified: 2026-12-08T09:01:10.272Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.22
 !
@@ -785,6 +785,8 @@
 ||adserver.virginmedia.com^
 ||adserver.yahoo.com^
 ||adserver01.de^
+||adserver1-images.backbeatmedia.com^
+||adserver1.backbeatmedia.com^
 ||adserver1.mindshare.de^
 ||adserver1.mokono.com^
 ||adserver1.ogilvy-interactive.de^
@@ -1024,7 +1026,6 @@
 ||b4psads.com^
 ||ba.afl.rakuten.co.jp^
 ||babs.tv2.dk^
-||backbeatmedia.com^
 ||banik.redigy.cz^
 ||banner-exchange-24.de^
 ||banner.ad.nu^
@@ -1179,6 +1180,7 @@
 ||bs.yandex.ru^
 ||btrll.com^
 ||budsinc.com^
+||bullseye.backbeatmedia.com^
 ||burstmedia.com^
 ||business.opera.com^
 ||buyhitscheap.com^
