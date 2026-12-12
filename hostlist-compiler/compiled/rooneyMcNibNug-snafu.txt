@@ -3,7 +3,7 @@
 ! Description: A general ad & tracking domain blocklist for pi-hole.
 ! Homepage: https://github.com/RooneyMcNibNug/pihole-stuff
 ! License: WTFPL
-! Last modified: 2026-12-10T09:04:47.492Z
+! Last modified: 2026-12-12T09:04:47.648Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.22
 !
@@ -18555,3 +18555,8 @@ safernetwork.io
 ||click.images.pexels.com^
 ||analyticsg.pexels.com^
 ||ad.pexels.com^
+||ai.pushowl.com^
+||zuckerberg.pushowl.com^
+||analytics.pushowl.com^
+||cdn.pushowl.com^
+||analyticsp1l.pushowl.com^
