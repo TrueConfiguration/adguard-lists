@@ -3,7 +3,7 @@
 ! Description: Blocking mobile ad providers and some analytics providers.
 ! Homepage: https://github.com/jdlingyu/ad-wars/
 ! License: MIT License
-! Last modified: 2026-12-06T09:00:18.884Z
+! Last modified: 2026-12-16T09:00:18.963Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.22
 !
@@ -1284,7 +1284,6 @@
 ||personalization.bloomberg.com^
 ||tracking.bloomberg.com^
 # [bluebillywig.com]
-||cdn.bluebillywig.com^
 ||stats.bluebillywig.com^
 ||vms.bluebillywig.com^
 # [bluecava.com]
@@ -5784,7 +5783,6 @@
 ||cdn.usefathom.com^
 # [usefomo.com]
 ||geocode.usefomo.com^
-||www.usefomo.com^
 # [useinsider.com]
 ||segment.api.useinsider.com^
 # [userleap.com]
