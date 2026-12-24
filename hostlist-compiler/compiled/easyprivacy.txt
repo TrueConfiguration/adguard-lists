@@ -3,7 +3,7 @@
 ! Description: General tracking systems
 ! Homepage: https://github.com/easylist/easylist
 ! License: MIT License
-! Last modified: 2026-12-22T09:01:22.703Z
+! Last modified: 2026-12-24T09:01:22.472Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.22
 !
@@ -12,7 +12,7 @@
 ! Source: https://v.firebog.net/hosts/Easyprivacy.txt
 !
 # Easyprivacy, parsed and mirrored by https://firebog.net
-# Updated 21DEC26 from https://easylist.to/easylist/easyprivacy.txt
+# Updated 23DEC26 from https://easylist.to/easylist/easyprivacy.txt
 # This is sourced from an "adblock" style list which is flat-out NOT designed to work with DNS sinkholes
 # There WILL be mistakes with how this is parsed, due to how domain names are extracted and exceptions handled
 # Please bring any parsing issues up at https://github.com/WaLLy3K/wally3k.github.io/issues prior to raising a request upstream
@@ -5640,6 +5640,7 @@
 ||analytics.tufos.com.br^
 ||analytics.turnertv.com^
 ||analytics.tver.jp^
+||analytics.twitter.com^
 ||analytics.ubs.com^
 ||analytics.uhhospitals.org^
 ||analytics.underarmour.com^
@@ -7104,7 +7105,9 @@
 ||auth.carte-gr.total.fr^
 ||authentic3d.actonservice.com^
 ||authsmtp.happ.social^
+||autoanew.com^
 ||autoappearancetraining.com^
+||autoeffort.com^
 ||autoimmunity.thermo.com^
 ||autoimmunity.thermofisher.com^
 ||automate.gixxy.com^
@@ -7116,6 +7119,7 @@
 ||automotive.autodeskcommunications.com^
 ||automotive.balluff.com^
 ||automotive-business.vodafone.com^
+||autoowns.com^
 ||autovista-fi.autovistagroup.com^
 ||autovista-fr.autovistagroup.com^
 ||autovistaintelligence.autovistagroup.com^
@@ -7405,6 +7409,7 @@
 ||banner.appsflyersdk.com^
 ||bannerave.com^
 ||banstat.nadavi.net^
+||banyanweb.com^
 ||bapages.carte-gr.total.fr^
 ||barbarousbase.com^
 ||barbershirts.com^
@@ -7769,6 +7774,7 @@
 ||blog.trinityconsultants.com^
 ||bloomreach.co^
 ||bloomsend.com^
+||bloomsfair.com^
 ||blsoof.wirwinzer.de^
 ||bl-test.curatedplanet.com^
 ||bluebellbooks.com^
@@ -7854,6 +7860,7 @@
 ||bobswatches.actonservice.com^
 ||boelsl.lastijerasmagicas.com^
 ||boewzj.meiji-jisho.com^
+||bogusreality.com^
 ||boiledegglabs.com^
 ||boilingbeetle.com^
 ||boilingcredit.com^
@@ -7874,6 +7881,7 @@
 ||boomboomcloud.com^
 ||boomerang.dell.com^
 ||boostbehavior.com^
+||boosterfunnel.com^
 ||booster.osnova.io^
 ||bopmkf.lolahome.es^
 ||boqufs.2nn.jp^
@@ -8562,6 +8570,7 @@
 ||cattlecommittee.com^
 ||cauldronfest.com^
 ||causecherry.com^
+||causeguru.com^
 ||cautiouscherries.com^
 ||cautiouscrate.com^
 ||cautiouscredit.com^
@@ -9150,6 +9159,7 @@
 ||cogstate.actonservice.com^
 ||cogxmr.travelplanet.pl^
 ||cohesive.actonservice.com^
+||cohesivemind.com^
 ||col.casa.it^
 ||coldbalance.com^
 ||coldcallpro.com^
@@ -9363,6 +9373,7 @@
 ||community.chpw.org^
 ||community.fusesource.com^
 ||community.keeperz.app^
+||commzen.com^
 ||compare.easyviaggio.com^
 ||compare.easyviajar.com^
 ||comparereaction.com^
@@ -11583,6 +11594,7 @@
 ||discover.tenplay.com.au^
 ||discreetfield.com^
 ||discreetquarter.com^
+||discusfishinfo.com^
 ||dispatchunique.com^
 ||dispeldesign.com^
 ||displaymaxmerchandising.actonservice.com^
@@ -11756,6 +11768,7 @@
 ||doeeyeddear.com^
 ||do.exaai.chat^
 ||dogcollarfavourbluff.com^
+||doghunter.net^
 ||doh.cq0.co^
 ||dohmen.actonservice.com^
 ||dollarbouquet.com^
@@ -12308,6 +12321,7 @@
 ||edtrainingcenter.actonservice.com^
 ||education.bendigotafe.edu.au^
 ||education.brettdanko.com^
+||educationbyte.com^
 ||educationcar.com^
 ||education.eatoncambridge.com^
 ||education.graduateprogram.org^
@@ -13541,6 +13555,7 @@
 ||exhibitsneeze.com^
 ||exhibit.ubm-events.com^
 ||eximius.epoise.com^
+||existholistic.com^
 ||exitachieve.myre.io^
 ||exitblocked.com^
 ||exmeqy.smartbuyglasses.de^
@@ -13845,6 +13860,7 @@
 ||finalleague.com^
 ||finaloptics.com^
 ||financefear.com^
+||financepunch.com^
 ||financialeducation-info.uchicago.edu^
 ||financialservices.nada.org^
 ||financialservices.teranet.ca^
@@ -13889,6 +13905,7 @@
 ||fitnessmapper.com^
 ||fitnesssponsor.com^
 ||fitwithalpine.com^
+||fivebits.net^
 ||fiveplusthree.com^
 ||fivesidedsquare.com^
 ||fiwinet.firmenwissen.com^
@@ -13912,6 +13929,7 @@
 ||fkwc.sfr.fr^
 ||fkxlsc.fenix-store.com^
 ||fl5dpe.oui.sncf^
+||flagsflyforever.com^
 ||flakyfeast.com^
 ||flameuncle.com^
 ||flashplayerfeedback.adobe.com^
@@ -23757,6 +23775,7 @@
 ||metrics.trendmicro.co.jp^
 ||metrics.trendmicro.com^
 ||metrics.trendyol.com^
+||metrics.tresorit.com^
 ||metrics.trovix.com^
 ||metrics.trucker.com^
 ||metrics.tryg.dk^
