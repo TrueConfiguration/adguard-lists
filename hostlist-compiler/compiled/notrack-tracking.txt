@@ -3,7 +3,7 @@
 ! Description: Domains classified as tracking or advertising
 ! Homepage: https://gitlab.com/quidsup/notrack-blocklists
 ! License: GPLv3
-! Last modified: 2026-12-18T09:04:11.613Z
+! Last modified: 2027-01-02T09:04:13.227Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.22
 !
@@ -344,6 +344,7 @@
 ||agafurretor.com^
 ||agkn.com^
 ||ahalogy.com^
+||ahrefs.com^
 ||aiactiv.io^
 ||aidata.io^
 ||aiir.net^
@@ -1817,6 +1818,7 @@
 ||metrics.mzstatic.com^
 ||metrics.plex.tv^
 ||metrics.postoffice.co.uk^
+||metrics.rapidedge.io^
 ||metrics.raptr.com^
 ||metrics.roblox.com^
 ||metrics.ubuntu.com^
